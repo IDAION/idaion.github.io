@@ -1,0 +1,306 @@
+﻿================================================================
+  IDAION MATROSHKA - HANDBUCH
+  Sprachtrainer Deutsch - Russisch
+  Stand: Dezember 2026 - Version 1.2.x
+================================================================
+
+INHALT
+  1.  Was ist IDAION Matroshka?
+  2.  Schnellstart: die ersten fuenf Minuten
+  3.  Die Reiter im Einzelnen
+      3.1  Uebersicht
+      3.2  Themen
+      3.3  Vokabeln
+      3.4  Karteikarten
+      3.5  Wortschatz-Editor
+      3.6  Wissensquiz
+      3.7  Satzerklaerungen
+      3.8  Einstellungen
+      3.9  Impressum
+  4.  Wortschatz-Dateien und CSV: laden, importieren, exportieren
+  5.  Aussprache: Vorlesen, Lautstaerke, Tempo, Stimme testen
+  6.  Spracherkennung und Mikrofontest
+  7.  Updates
+  8.  Das Protokoll (Fehlerprotokoll)
+  9.  Probleme und Loesungen
+ 10.  Datenschutz
+ 11.  Kontakt
+
+================================================================
+1. WAS IST IDAION MATROSHKA?
+================================================================
+IDAION Matroshka ist ein kostenloser Sprachtrainer fuer das
+Sprachpaar Deutsch - Russisch. Der Wortschatz umfasst ueber
+1700 Lerneintraege, die aus externen Wortschatz-Dateien geladen
+werden. Das Programm braucht keine Installation (als Python-
+Skript genuegt ein Doppelstart), keine Registrierung und keine
+Internetverbindung - nur der Update-Check darf kurz online.
+
+Alle Daten (Fortschritt, Einstellungen, geladene Dateien) bleiben
+auf deinem Computer. Es gibt keine Werbung und keine Uebertragung
+an Dritte.
+
+Diese Datei ist das Handbuch. Es liegt als externe Textdatei
+(Handbuch_DE.txt bzw. Handbuch_RU.txt) im Programmordner und kann
+auch ohne laufendes Programm gelesen werden.
+
+================================================================
+2. SCHNELLSTART: DIE ERSTEN FUENF MINUTEN
+================================================================
+ 1. Programm starten. Das Fenster "IDAION Matroshka" oeffnet sich
+    mit dem Reiter "Uebersicht".
+ 2. Oben rechts die Programmssprache waehlen: "Deutsch" oder
+    "Russisch". Die gesamte Oberflaeche wechselt sofort.
+ 3. Oben links die Lernrichtung einstellen, zum Beispiel
+    "Deutsch - Russisch": du siehst zuerst das deutsche Wort und
+    lernst die russische Entsprechung.
+ 4. Reiter "Themen" oeffnen, ein Thema waehlen und laden. Die
+    Titelzeile zeigt dann, wie viele Lerneintraege aus wie vielen
+    Dateien geladen sind.
+ 5. Reiter "Karteikarten" oeffnen und loslegen. Fuer alles Weitere
+    lies die Kapitel unten - sie erklaeren jeden Reiter im Detail.
+
+================================================================
+3. DIE REITER IM EINZELNEN
+================================================================
+
+3.1 UEBERSICHT
+--------------
+Die Uebersicht ist die Startseite. Sie zeigt deinen Lernstand:
+wie viele Eintraege geladen sind, aus wie vielen Dateien sie
+stammen und wo du mit deinem Tagesziel stehst. Von hier aus
+kommst du mit einem Klick in die anderen Reiter. Der Reiter
+hilft, einen Ueberblick zu behalten, ohne dass du dich durch
+alle Registerblaetter klicken musst.
+
+3.2 THEMEN
+----------
+Hier waehlst du, WORUEBER du heute lernen willst. Die Eintraege
+sind in thematische Pakete gruppiert (Alltag, Reisen, Familie
+und weitere). Thema anklicken, laden, fertig - die geladenen
+Eintraege stehen den anderen Reitern (Vokabeln, Karteikarten,
+Quiz) zur Verfuegung. Mehrere Dateien koennen gleichzeitig
+geladen sein; die Titelzeile im Hauptfenster zeigt immer die
+aktuelle Summe an ("1734 Lerneintraege - 6 Dateien geladen").
+
+3.3 VOKABELN
+------------
+Eine kompakte Liste aller geladenen Eintraege: deutsches Wort,
+russische Uebersetzung, Typ (z.B. "wort" fuer ein Einzelwort).
+Diese Liste ist die Referenz - hier siehst du auf einen Blick,
+was gerade in deinem Lernbestand ist. Nutze die Liste, um vor
+dem Ueben zu schauen oder nach einem bestimmten Wort zu suchen.
+
+3.4 KARTEIKARTEN
+----------------
+Das Herzstueck des Uebens. Du siehst eine Karte mit dem Wort
+in der Quellsprache und denkst dir die Uebersetzung. Erst
+umdrehen (bzw. anzeigen lassen), dann selbst bewerten:
+gewusst oder nicht gewusst. Nicht gewusste Karten kommen
+spaeter wieder. So bleibt das Gelernte haften - Wiederholung
+in Abstaenden ist die wirksamste Lernmethode.
+
+3.5 WORTSCHATZ-EDITOR
+---------------------
+Hier baust du deinen eigenen Wortschatz auf: Eintraege anlegen,
+aendern, loeschen. Der Knopf "Wortschatz erstellen" fuehrt durch
+das Anlegen neuer Eintraege. Alles, was du hier anlegst, landet
+in deinem Wortschatz und steht sofort in Karteikarten und Quiz
+zur Verfuegung. Tipp: Typ-Feld sauber fuellen (z.B. "wort" fuer
+Einzelwoerter) - dann laesst sich der Bestand spaeter filtern
+und exportieren.
+
+3.6 WISSENSQUIZ
+---------------
+Das Quiz prueft dein Wissen uber die geladenen Eintraege.
+Du bekommst Fragen gestellt und waehlst oder tippst die Antwort.
+Das Quiz mischt, so dass du nicht nur die Reihenfolge der Liste
+auswendig lernst. Ideal nach dem ersten Durchlauf mit den
+Karteikarten: erst verstehen, dann abfragen.
+
+3.7 SATZERKLAERUNGEN
+--------------------
+Hier erklaert das Programm Saetze: wie sie aufgebaut sind, was
+einzelne Woerter und Formen bedeuten. Der Reiter ist scrollbar
+(wenn der Inhalt laenger als das Fenster ist, erscheint rechts
+eine Bildlaufleiste). Gut, um ueber Einzelwoerter hinauszukommen
+und zu sehen, wie die Sprache im ganzen Satz funktioniert.
+
+3.8 EINSTELLUNGEN
+-----------------
+Der Reiter ist scrollbar - runterscrollen, um alle Bereiche zu
+sehen. Von oben nach unten:
+
+ - Programmsprache: Deutsch oder Russisch. Schaltet sofort die
+   komplette Oberflaeche um. Das Handbuch oeffnet sich passend
+   zur gewaehlten Sprache (siehe Knopf unten).
+ - Lernrichtung: "Deutsch - Russisch" oder "Russisch - Deutsch".
+ - Sprachausgabe: Sprechgeschwindigkeit (Tempo), Lautstaerke
+   (Regler) und der Knopf "Stimme testen" - er liest einen
+   Beispieltext vor, damit du Einstellungen hoeren kannst,
+   bevor du sie im Unterricht brauchst.
+ - Vorlesen: Woerter und Saetze koennen in den Karten
+   vorgelesen werden.
+ - Tagesziel: dein Tagesplan - wie viele Eintraege du heute
+   lernen willst. Die Uebersicht zeigt den Fortschritt dazu.
+ - Spracherkennung und Mikrofontest: zum Sprechen-Ueben und zum
+   Pruefen, ob dein Mikrofon vom System erkannt wird.
+ - Protokoll: "Protokoll oeffnen" zeigt die Protokolldatei,
+   "Protokoll leeren" setzt sie zurueck. Siehe Kapitel 8.
+ - Updates: Installierte Version, Online-Version und Zustand -
+   dazu der Knopf "Auf Updates pruefen". Siehe Kapitel 7.
+ - Handbuch oeffnen: oeffnet diese Datei in der passenden
+   Sprache (Handbuch_DE.txt oder Handbuch_RU.txt aus dem
+   Programmordner).
+
+3.9 IMPRESSUM
+-------------
+Anbieterangaben gemaess Paragraph 5 DDG und Verantwortlichkeit
+nach Paragraph 18 Abs. 2 MStV. Das Impressum enthaelt die
+Pflichtangaben - es ist bewusst frei von Funktionen und Knuepfen.
+
+================================================================
+4. WORTSCHATZ-DATEIEN UND CSV: LADEN, IMPORTIEREN, EXPORTIEREN
+================================================================
+Der Wortschatz liegt in externen Dateien - keine Daten stecken
+im Programm fest, du bleibst Herr deiner Listen.
+
+DATEIEN LADEN
+  Beim Start bzw. uber die Auswahl laedt das Programm mehrere
+  Wortschatz-Dateien gleichzeitig. Die Titelzeile zeigt an,
+  wie viele Eintraege aus wie vielen Dateien geladen sind.
+
+IMPORT (CSV)
+  Eigene Listen kannst du als CSV-Datei importieren. Das
+  Format: eine Zeile pro Eintrag, Felder getrennt mit Semikolon:
+
+    Deutsch;Russisch;Typ
+    der Weg;дорога;wort
+
+  Wichtig: die Datei in UTF-8 (mit BOM) speichern, sonst kommen
+  kyrillische Zeichen falsch an. Excel beim Speichern unter
+  "CSV UTF-8" waehlen lassen.
+
+EXPORT (CSV)
+  Uber "Liste exportieren" speicherst du den aktuellen Bestand
+  als CSV-Datei. Dateiname und Zielordner waehlst du im
+  Windows-Dialog. Falls beim Speichern in Dokumente die Meldung
+  "Datei wurde nicht gefunden" kommt: das ist der
+  Ransomware-Schutz von Windows (Kontrollierter Ordnerzugriff),
+  der unbekannte Programme blockiert - siehe Kapitel 9.
+
+================================================================
+5. AUSSPRACHE: VORLESEN, LAUTSTAERKE, TEMPO, STIMME TESTEN
+================================================================
+Die Sprachausgabe (TTS) liest Woerter und Saetze vor - beide
+Sprachen. In den Einstellungen stellst du ein:
+
+ - Tempo: schneller oder langsamer sprechen. Fuer Anfaenger
+   erst etwas verlangsamen - die Endungen in russischen
+   Woertern hoert man so deutlich besser.
+ - Lautstaerke: Regler ziehen, dann sofort mit "Stimme testen"
+   kontrollieren. So findest du die richtige Stellung, ohne
+   den Unterricht zu unterbrechen.
+ - Vorlesen in den Karten: die Karteikarten bieten das
+   Vorlesen des Wortes bzw. des Satzes an. Hoeren und
+   Nachsprechen ist die kuerzeste Straeffe zum korrekten
+   Akzent.
+
+================================================================
+6. SPRACHERKENNUNG UND MIKROFONTEST
+================================================================
+Die Spracherkennung nimmt dein gesprochenes Deutsch bzw.
+Russisch auf und vergleicht es - du kannst also auch Sprechen
+ueben, nicht nur Hoeren und Lesen. Der Mikrofontest zeigt
+vorher, ob Windows dein Mikrofon korrekt durchreicht. Wenn der
+Test nichts hoert: Mikrofon in den Windows-Einstellungen
+(System > Sound > Eingabe) pruefen und dem Programm den
+Zugriff auf das Mikrofon erlauben.
+
+================================================================
+7. UPDATES
+================================================================
+Das Programm prueft beim Start (etwa 4 Sekunden nach dem
+Oeffnen) still auf GitHub, ob es eine neuere Version gibt.
+Die Anzeige steht in den EINSTELLUNGEN im Abschnitt "Updates":
+
+ - Installiert: die Version, die bei dir laeuft.
+ - Online: die Versionsnummer aus der version.txt auf GitHub.
+ - Zustand: "Version aktuell - nichts zu tun" oder
+   "Neue Version x.y.z verfuegbar".
+
+Knopf "Auf Updates pruefen": startet den Check von Hand und
+zeigt das Ergebnis IMMER als Fenster - auch dann, wenn der
+Server nicht erreichbar oder die version.txt unlesbar ist.
+So siehst du immer den konkreten Grund, niemals nur eine
+stumme Ausrede.
+
+Hinweis: liegst du mit der installierten Version UBER der
+Online-Nummer (weil du lokal weitergebaut hast), bleibt es bei
+"Version aktuell" - das Programm meldet nur HOEHERE
+Online-Nummern als Update.
+
+================================================================
+8. DAS PROTOKOLL (FEHLERPROTOKOLL)
+================================================================
+Das Protokoll ist die schwarze Box des Programms. Bei Fehlern
+(sprachlicher Art oder technischer) landet dort eine Zeile mit
+Zeitstempel und Beschreibung. Der Update-Check schreibt dort
+ebenfalls sein Ergebnis, auch die stillen Faelle.
+
+ - "Protokoll oeffnen" zeigt die Datei im Standard-Editor.
+ - "Protokoll leeren" setzt sie zurueck (vorher oeffnen, wenn
+   du etwas daraus brauchst).
+
+Wenn das Programm sich seltsam verhaelt: erst ins Protokoll
+schauen, dann fagen. Die meisten Raetzel loesen sich mit
+einer Zeile daraus.
+
+================================================================
+9. PROBLEME UND LOESUNGEN
+================================================================
+"Datei wurde nicht gefunden" beim Speichern des Exports
+  Ursache: Kontrollierter Ordnerzugriff von Windows (Ransomware-
+  Schutz von Windows Defender) blockiert das Schreiben in
+  Dokumente, Desktop, Bilder. Loesung: Windows-Sicherheit >
+  Viren- und Bedrohungsschutz > Schutz vor Ransomware >
+  "Kontrollierten Ordnerzugriff ueber eine App zulassen" und
+  dort IDAION_Matroshka.exe hinzufuegen. Schnelltest: Export
+  in den Ordner Downloads - dort blockiert nichts.
+
+"Datei wurde nicht gefunden" beim Oeffnen des Handbuchs
+  Die Handbuch-Datei fehlt im Programmordner. Handbuch_DE.txt
+  (bzw. Handbuch_RU.txt) in den Ordner der Programmdatei
+  legen, dann den Knopf erneut druecken.
+
+Die exe startet nicht / SmartScreen meldet sich
+  Windows prueft unbekannte Programme. Mit "Weitere Infos" >
+  "Trotzdem ausfuehren" startest du das Programm - es enthaelt
+  nichts Unerwartetes, der Quellcode liegt offen.
+
+TTS spricht nicht
+  Lautstaerke pruefen (auch die System-Lautstaerke), danach
+  Tempo testen, dann "Stimme testen" druecken. Bleibt es still,
+  im Protokoll nachsehen.
+
+Mikrofon wird nicht erkannt
+  Windows-Einstellungen > System > Sound > Eingabe: richtiges
+  Geraet waehlen, dann den Mikrofontest im Programm wiederholen.
+
+================================================================
+10. DATENSCHUTZ
+================================================================
+Alle Daten (Fortschritt, Einstellungen, Wortschatz) bleiben auf
+deinem Computer. Keine Registrierung, keine Werbung, keine
+Uebertragung an Dritte. Einzige Online-Aktion: der Update-Check,
+der nur die versionsnummer von GitHub liest - es werden keine
+persoenlichen Daten gesendet.
+
+================================================================
+11. KONTAKT
+================================================================
+IDAION Digital Solutions
+Markus Bertele
+Kontakt: markus.bertele@gmail.com
+
+================================================================
